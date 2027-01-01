@@ -1,0 +1,4 @@
+# 固定用实测过的版本：较旧的 stable（1.94）编出的过程宏在 macOS 27 上会被 dyld 拒绝。
+# 用 rustup 时会自动装好这个版本；不用 rustup 时，1.82 以上（见 Cargo.toml 的 rust-version）都可以试。
+[toolchain]
+channel = "1.99.1"

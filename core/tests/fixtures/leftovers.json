@@ -1,0 +1,559 @@
+{
+  "events": [
+    {
+      "app": {
+        "bundle_id": "com.example.Demo",
+        "bytes": 2240512,
+        "items": [
+          {
+            "bytes": 2105344,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 2,
+            "ino": 1000,
+            "kind": "support",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Application Support/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "medium",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1001,
+            "kind": "support",
+            "match": "name",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Application Support/Demo Player",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1002,
+            "kind": "cache",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Caches/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1003,
+            "kind": "cache",
+            "match": "prefix",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Caches/com.example.Demo.ShipIt",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1004,
+            "kind": "prefs",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Preferences/com.example.Demo.plist",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1005,
+            "kind": "byhost_prefs",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Preferences/ByHost/com.example.Demo.0A1B2C3D-0000-1111-2222-333344445555.plist",
+            "preselect": true
+          },
+          {
+            "bytes": 16384,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 2,
+            "ino": 1006,
+            "kind": "container",
+            "match": "exact",
+            "mtime": 1763000000,
+            "note": "has_documents",
+            "path": "/Users/demo/Library/Containers/com.example.Demo",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1007,
+            "kind": "container",
+            "match": "prefix",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Containers/com.example.Demo.Share",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "medium",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1008,
+            "kind": "group_container",
+            "match": "group",
+            "mtime": 1763000000,
+            "note": "shared_with:com.example.Other",
+            "path": "/Users/demo/Library/Group Containers/ABCDE12345.com.example.shared",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "medium",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1009,
+            "kind": "group_container",
+            "match": "group",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Group Containers/group.com.example.solo",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1010,
+            "kind": "saved_state",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Saved Application State/com.example.Demo.savedState",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1011,
+            "kind": "http_storage",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/HTTPStorages/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1012,
+            "kind": "http_storage",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/HTTPStorages/com.example.Demo.binarycookies",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1013,
+            "kind": "webkit",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/WebKit/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1014,
+            "kind": "cookies",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Cookies/com.example.Demo.binarycookies",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "medium",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1015,
+            "kind": "logs",
+            "match": "name",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Logs/Demo Player",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1016,
+            "kind": "logs",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Logs/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1017,
+            "kind": "scripts",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Application Scripts/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1018,
+            "kind": "launch_agent",
+            "label": "com.example.Demo.helper",
+            "match": "agent",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/LaunchAgents/com.example.Demo.helper.plist",
+            "preselect": true
+          }
+        ],
+        "readonly": [
+          {
+            "kind": "helper_tool",
+            "path": "/Library/PrivilegedHelperTools/com.example.Demo.updater",
+            "reason": "admin"
+          }
+        ]
+      },
+      "index": 0,
+      "type": "app_leftovers"
+    }
+  ],
+  "request": {
+    "agents": [
+      {
+        "label": "com.example.Demo.helper",
+        "plist": "/Users/demo/Library/LaunchAgents/com.example.Demo.helper.plist",
+        "program": "/Applications/Demo.app/Contents/MacOS/DemoHelper"
+      },
+      {
+        "label": "com.example.Gone.agent",
+        "plist": "/Users/demo/Library/LaunchAgents/com.example.Gone.agent.plist",
+        "program": "/Applications/Gone.app/Contents/MacOS/Agent"
+      }
+    ],
+    "apps": [
+      {
+        "bundle_id": "com.example.Demo",
+        "groups": [
+          "ABCDE12345.com.example.shared",
+          "group.com.example.solo"
+        ],
+        "names": [
+          "Demo",
+          "Demo Player"
+        ],
+        "path": "/Applications/Demo.app",
+        "team_id": "ABCDE12345"
+      }
+    ],
+    "home": "/Users/demo",
+    "installed": [
+      {
+        "bundle_id": "com.example.Demo",
+        "groups": [
+          "ABCDE12345.com.example.shared",
+          "group.com.example.solo"
+        ],
+        "names": [
+          "Demo",
+          "Demo Player"
+        ],
+        "path": "/Applications/Demo.app",
+        "team_id": "ABCDE12345"
+      },
+      {
+        "bundle_id": "com.example.Other",
+        "groups": [
+          "ABCDE12345.com.example.shared"
+        ],
+        "names": [
+          "Other"
+        ]
+      }
+    ],
+    "job": 1099511627776
+  },
+  "result": {
+    "apps": [
+      {
+        "bundle_id": "com.example.Demo",
+        "bytes": 2240512,
+        "items": [
+          {
+            "bytes": 2105344,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 2,
+            "ino": 1000,
+            "kind": "support",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Application Support/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "medium",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1001,
+            "kind": "support",
+            "match": "name",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Application Support/Demo Player",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1002,
+            "kind": "cache",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Caches/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1003,
+            "kind": "cache",
+            "match": "prefix",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Caches/com.example.Demo.ShipIt",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1004,
+            "kind": "prefs",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Preferences/com.example.Demo.plist",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1005,
+            "kind": "byhost_prefs",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Preferences/ByHost/com.example.Demo.0A1B2C3D-0000-1111-2222-333344445555.plist",
+            "preselect": true
+          },
+          {
+            "bytes": 16384,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 2,
+            "ino": 1006,
+            "kind": "container",
+            "match": "exact",
+            "mtime": 1763000000,
+            "note": "has_documents",
+            "path": "/Users/demo/Library/Containers/com.example.Demo",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1007,
+            "kind": "container",
+            "match": "prefix",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Containers/com.example.Demo.Share",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "medium",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1008,
+            "kind": "group_container",
+            "match": "group",
+            "mtime": 1763000000,
+            "note": "shared_with:com.example.Other",
+            "path": "/Users/demo/Library/Group Containers/ABCDE12345.com.example.shared",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "medium",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1009,
+            "kind": "group_container",
+            "match": "group",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Group Containers/group.com.example.solo",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1010,
+            "kind": "saved_state",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Saved Application State/com.example.Demo.savedState",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1011,
+            "kind": "http_storage",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/HTTPStorages/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1012,
+            "kind": "http_storage",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/HTTPStorages/com.example.Demo.binarycookies",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1013,
+            "kind": "webkit",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/WebKit/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1014,
+            "kind": "cookies",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Cookies/com.example.Demo.binarycookies",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "medium",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1015,
+            "kind": "logs",
+            "match": "name",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Logs/Demo Player",
+            "preselect": false
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1016,
+            "kind": "logs",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Logs/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 8192,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1017,
+            "kind": "scripts",
+            "match": "exact",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Application Scripts/com.example.Demo",
+            "preselect": true
+          },
+          {
+            "bytes": 4096,
+            "confidence": "high",
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1018,
+            "kind": "launch_agent",
+            "label": "com.example.Demo.helper",
+            "match": "agent",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/LaunchAgents/com.example.Demo.helper.plist",
+            "preselect": true
+          }
+        ],
+        "readonly": [
+          {
+            "kind": "helper_tool",
+            "path": "/Library/PrivilegedHelperTools/com.example.Demo.updater",
+            "reason": "admin"
+          }
+        ]
+      }
+    ],
+    "cancelled": false,
+    "denied": [],
+    "elapsed_ms": 12,
+    "fda": true
+  }
+}

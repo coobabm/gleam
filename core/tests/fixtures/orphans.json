@@ -1,0 +1,138 @@
+{
+  "events": [
+    {
+      "bytes": 3170304,
+      "done": 3,
+      "files": 5,
+      "total": 6,
+      "type": "orphan_progress"
+    }
+  ],
+  "request": {
+    "agents": [
+      {
+        "label": "com.example.Demo.helper",
+        "plist": "/Users/demo/Library/LaunchAgents/com.example.Demo.helper.plist",
+        "program": "/Applications/Demo.app/Contents/MacOS/DemoHelper"
+      },
+      {
+        "label": "com.example.Gone.agent",
+        "plist": "/Users/demo/Library/LaunchAgents/com.example.Gone.agent.plist",
+        "program": "/Applications/Gone.app/Contents/MacOS/Agent"
+      }
+    ],
+    "home": "/Users/demo",
+    "installed_ids": [
+      "com.example.Demo",
+      "com.example.Other"
+    ],
+    "job": 1099511627776,
+    "running_ids": [
+      "com.example.Demo"
+    ]
+  },
+  "result": {
+    "cancelled": false,
+    "complete": true,
+    "denied": [],
+    "elapsed_ms": 12,
+    "fda": true,
+    "hidden": {
+      "sdk": 0,
+      "sensitive": 0,
+      "small": 0,
+      "unclear": 0,
+      "vendor": 0
+    },
+    "orphans": [
+      {
+        "bundle_id": "com.example.Gone",
+        "bytes": 3178496,
+        "items": [
+          {
+            "bytes": 3153920,
+            "dev": 16777234,
+            "files": 2,
+            "ino": 1000,
+            "kind": "container",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Containers/com.example.Gone"
+          },
+          {
+            "bytes": 8192,
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1001,
+            "kind": "support",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Application Support/com.example.Gone"
+          },
+          {
+            "bytes": 8192,
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1002,
+            "kind": "saved_state",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Saved Application State/com.example.Gone.savedState"
+          },
+          {
+            "bytes": 4096,
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1003,
+            "kind": "launch_agent",
+            "label": "com.example.Gone.agent",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/LaunchAgents/com.example.Gone.agent.plist"
+          },
+          {
+            "bytes": 4096,
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1004,
+            "kind": "prefs",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Preferences/com.example.Gone.plist"
+          }
+        ],
+        "mtime": 1763000000,
+        "recent": false
+      },
+      {
+        "bundle_id": "net.oldtool.Mini",
+        "bytes": 4096,
+        "items": [
+          {
+            "bytes": 4096,
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1005,
+            "kind": "prefs",
+            "mtime": 1763000000,
+            "path": "/Users/demo/Library/Preferences/net.oldtool.Mini.plist"
+          }
+        ],
+        "mtime": 1763000000,
+        "recent": false
+      },
+      {
+        "bundle_id": "org.stillused.Tool",
+        "bytes": 4096,
+        "items": [
+          {
+            "bytes": 4096,
+            "dev": 16777234,
+            "files": 1,
+            "ino": 1006,
+            "kind": "prefs",
+            "mtime": 1797800000,
+            "path": "/Users/demo/Library/Preferences/org.stillused.Tool.plist"
+          }
+        ],
+        "mtime": 1797800000,
+        "recent": true
+      }
+    ]
+  }
+}

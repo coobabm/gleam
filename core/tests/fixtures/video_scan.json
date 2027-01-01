@@ -1,0 +1,564 @@
+{
+  "bytes": 30752768,
+  "cancelled": false,
+  "elapsed_ms": 0,
+  "projects": [
+    {
+      "active": true,
+      "bytes": 18624512,
+      "denied": 0,
+      "editor_files": 0,
+      "episodes": [
+        {
+          "active": false,
+          "bytes": 1937408,
+          "finished": "/Users/demo/Projects/小岛日记/v1-灯塔/成片/灯塔-终版-2K.mp4",
+          "id": "v1-灯塔",
+          "in_use": false,
+          "last_active": 1797408000,
+          "name": "v1-灯塔",
+          "outs": [
+            "/Users/demo/Projects/小岛日记/out/v1"
+          ],
+          "path": "/Users/demo/Projects/小岛日记/v1-灯塔"
+        },
+        {
+          "active": true,
+          "bytes": 12980224,
+          "id": "v2-渡船",
+          "in_use": false,
+          "last_active": 1799740800,
+          "name": "v2-渡船",
+          "path": "/Users/demo/Projects/小岛日记/v2-渡船"
+        }
+      ],
+      "files": 164,
+      "groups": [
+        {
+          "bytes": 12976128,
+          "id": "frames",
+          "items": [
+            {
+              "bytes": 6488064,
+              "dev": 1,
+              "episode": "v2-渡船",
+              "files": 72,
+              "ino": 1001,
+              "is_dir": true,
+              "meta": {
+                "count": 72,
+                "first": "f_00000.png",
+                "holds": [
+                  "no_finished",
+                  "active"
+                ],
+                "last": "f_00071.png"
+              },
+              "mtime": 1799222400,
+              "name": "S01",
+              "path": "/Users/demo/Projects/小岛日记/v2-渡船/out/draft/S01",
+              "reason": "还没有找到成品视频",
+              "reclaimable": 6488064,
+              "selected": false
+            },
+            {
+              "bytes": 6488064,
+              "dev": 1,
+              "episode": "v2-渡船",
+              "files": 72,
+              "ino": 1002,
+              "is_dir": true,
+              "meta": {
+                "count": 72,
+                "first": "f_00000.png",
+                "holds": [
+                  "no_finished",
+                  "keep_note",
+                  "active"
+                ],
+                "last": "f_00071.png"
+              },
+              "mtime": 1798963200,
+              "name": "S01",
+              "path": "/Users/demo/Projects/小岛日记/v2-渡船/out/draft_v1/S01",
+              "reason": "进度.md 里写着要留着",
+              "reclaimable": 6488064,
+              "selected": false
+            }
+          ],
+          "reclaimable": 12976128
+        },
+        {
+          "bytes": 4308992,
+          "id": "render_cache",
+          "items": [
+            {
+              "bytes": 2400256,
+              "dev": 1,
+              "files": 1,
+              "ino": 1003,
+              "is_dir": true,
+              "meta": {
+                "holds": [
+                  "active"
+                ],
+                "kind": "webpack_cache"
+              },
+              "mtime": 1797408000,
+              "name": ".cache",
+              "path": "/Users/demo/Projects/小岛日记/node_modules/.cache",
+              "reason": "这个工程 3 天前还动过",
+              "reclaimable": 2400256,
+              "selected": false
+            },
+            {
+              "bytes": 1908736,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 3,
+              "ino": 1004,
+              "is_dir": true,
+              "meta": {
+                "kind": "bundle"
+              },
+              "mtime": 1797321600,
+              "name": "bundle",
+              "path": "/Users/demo/Projects/小岛日记/out/v1/bundle",
+              "reason": "Remotion 打包副本，里面的素材在 public 里都有原件，渲染时会重新打包",
+              "reclaimable": 1908736,
+              "selected": true
+            }
+          ],
+          "reclaimable": 4308992
+        },
+        {
+          "bytes": 12288,
+          "id": "intermediate",
+          "items": [
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 1,
+              "ino": 1005,
+              "is_dir": false,
+              "meta": {
+                "finished": "/Users/demo/Projects/小岛日记/v1-灯塔/成片/灯塔-终版-2K.mp4",
+                "kind": "draft",
+                "seconds": 90.0
+              },
+              "mtime": 1796976000,
+              "name": "draft-540.mp4",
+              "path": "/Users/demo/Projects/小岛日记/out/v1/draft-540.mp4",
+              "reason": "之后已经有成品“灯塔-终版-2K.mp4”，要用时可以重新渲染",
+              "reclaimable": 4096,
+              "selected": true
+            },
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 1,
+              "ino": 1006,
+              "is_dir": false,
+              "meta": {
+                "finished": "/Users/demo/Projects/小岛日记/v1-灯塔/成片/灯塔-终版-2K.mp4",
+                "kind": "stems",
+                "seconds": 90.0
+              },
+              "mtime": 1797321600,
+              "name": "mix.wav",
+              "path": "/Users/demo/Projects/小岛日记/out/v1/mix.wav",
+              "reason": "之后已经有成品“灯塔-终版-2K.mp4”，混音可以重新生成",
+              "reclaimable": 4096,
+              "selected": true
+            },
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 1,
+              "ino": 1007,
+              "is_dir": false,
+              "meta": {
+                "finished": "/Users/demo/Projects/小岛日记/v1-灯塔/成片/灯塔-终版-2K.mp4",
+                "kind": "raw",
+                "seconds": 90.0
+              },
+              "mtime": 1797321600,
+              "name": "raw-2k.mp4",
+              "path": "/Users/demo/Projects/小岛日记/out/v1/raw-2k.mp4",
+              "reason": "之后已经有成品“灯塔-终版-2K.mp4”，要用时可以重新渲染",
+              "reclaimable": 4096,
+              "selected": true
+            }
+          ],
+          "reclaimable": 12288
+        },
+        {
+          "bytes": 12288,
+          "id": "old_versions",
+          "items": [
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 1,
+              "ino": 1008,
+              "is_dir": false,
+              "meta": {
+                "differs": "length",
+                "height": 960,
+                "seconds": 88.0,
+                "set": "v1-灯塔/成片/灯塔-小样-540p.mp4",
+                "set_name": "灯塔",
+                "suggest": "review",
+                "width": 540
+              },
+              "mtime": 1796889600,
+              "name": "灯塔-小样-540p.mp4",
+              "path": "/Users/demo/Projects/小岛日记/v1-灯塔/成片/灯塔-小样-540p.mp4",
+              "reason": "长短和建议保留的不一样，是另一个剪辑",
+              "reclaimable": 4096,
+              "selected": false
+            },
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 1,
+              "ino": 1009,
+              "is_dir": false,
+              "meta": {
+                "height": 960,
+                "seconds": 90.0,
+                "set": "v1-灯塔/成片/灯塔-小样-540p.mp4",
+                "set_name": "灯塔",
+                "suggest": "move",
+                "width": 540
+              },
+              "mtime": 1797062400,
+              "name": "灯塔-小样2-540p.mp4",
+              "path": "/Users/demo/Projects/小岛日记/v1-灯塔/成片/灯塔-小样2-540p.mp4",
+              "reason": "小样或预览",
+              "reclaimable": 4096,
+              "selected": false
+            },
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 1,
+              "ino": 1010,
+              "is_dir": false,
+              "meta": {
+                "height": 2560,
+                "newest": true,
+                "seconds": 90.0,
+                "set": "v1-灯塔/成片/灯塔-小样-540p.mp4",
+                "set_name": "灯塔",
+                "suggest": "keep",
+                "width": 1440
+              },
+              "mtime": 1797408000,
+              "name": "灯塔-终版-2K.mp4",
+              "path": "/Users/demo/Projects/小岛日记/v1-灯塔/成片/灯塔-终版-2K.mp4",
+              "reason": "建议保留：这是成品",
+              "reclaimable": 4096,
+              "selected": false
+            },
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 1,
+              "ino": 1011,
+              "is_dir": false,
+              "meta": {
+                "height": 1280,
+                "seconds": 90.0,
+                "set": "v1-灯塔/成片/灯塔-小样-540p.mp4",
+                "set_name": "灯塔",
+                "suggest": "review",
+                "width": 720
+              },
+              "mtime": 1797408000,
+              "name": "灯塔-终版-手机版720p.mp4",
+              "path": "/Users/demo/Projects/小岛日记/v1-灯塔/成片/灯塔-终版-手机版720p.mp4",
+              "reason": "另一个清晰度的版本，看你还要不要发",
+              "reclaimable": 4096,
+              "selected": false
+            }
+          ],
+          "reclaimable": 12288
+        },
+        {
+          "bytes": 901120,
+          "id": "deps",
+          "items": [
+            {
+              "bytes": 901120,
+              "dev": 1,
+              "files": 1,
+              "ino": 1012,
+              "is_dir": true,
+              "meta": {
+                "contains": [
+                  "/Users/demo/Projects/小岛日记/node_modules/.cache"
+                ],
+                "install": "npm ci",
+                "lock": "package-lock.json"
+              },
+              "mtime": 1797408000,
+              "name": "node_modules",
+              "path": "/Users/demo/Projects/小岛日记/node_modules",
+              "reason": "要用时重新安装：npm ci",
+              "reclaimable": 901120,
+              "selected": false
+            }
+          ],
+          "reclaimable": 901120
+        },
+        {
+          "bytes": 18624512,
+          "id": "whole",
+          "items": [
+            {
+              "bytes": 18624512,
+              "dev": 1,
+              "files": 164,
+              "ino": 1013,
+              "is_dir": true,
+              "meta": {
+                "estimate": true,
+                "kind": "project"
+              },
+              "mtime": 1799740800,
+              "name": "小岛日记",
+              "path": "/Users/demo/Projects/小岛日记",
+              "reason": "最近 7 天还动过",
+              "reclaimable": 18624512,
+              "selected": false
+            },
+            {
+              "bytes": 12980224,
+              "dev": 1,
+              "episode": "v2-渡船",
+              "files": 146,
+              "ino": 1014,
+              "is_dir": true,
+              "meta": {
+                "estimate": true,
+                "kind": "episode"
+              },
+              "mtime": 1799740800,
+              "name": "v2-渡船",
+              "path": "/Users/demo/Projects/小岛日记/v2-渡船",
+              "reason": "最近 7 天还动过",
+              "reclaimable": 12980224,
+              "selected": false
+            },
+            {
+              "bytes": 16384,
+              "dev": 1,
+              "episode": "v1-灯塔",
+              "files": 5,
+              "ino": 1015,
+              "is_dir": true,
+              "meta": {
+                "estimate": true,
+                "kind": "episode"
+              },
+              "mtime": 1797408000,
+              "name": "v1-灯塔",
+              "path": "/Users/demo/Projects/小岛日记/v1-灯塔",
+              "reason": "整个文件夹，包括源码和素材，移走前请确认",
+              "reclaimable": 16384,
+              "selected": false
+            }
+          ],
+          "reclaimable": 18624512
+        }
+      ],
+      "id": "/Users/demo/Projects/小岛日记",
+      "in_use": false,
+      "kind": "remotion",
+      "last_active": 1799740800,
+      "name": "小岛日记",
+      "path": "/Users/demo/Projects/小岛日记"
+    },
+    {
+      "active": false,
+      "bytes": 12128256,
+      "denied": 0,
+      "editor_files": 0,
+      "episodes": [],
+      "files": 125,
+      "groups": [
+        {
+          "bytes": 10813440,
+          "id": "frames",
+          "items": [
+            {
+              "bytes": 10813440,
+              "dev": 1,
+              "files": 120,
+              "ino": 1016,
+              "is_dir": true,
+              "meta": {
+                "count": 120,
+                "first": "00000.png",
+                "holds": [
+                  "no_finished"
+                ],
+                "last": "00119.png"
+              },
+              "mtime": 1796544000,
+              "name": "frames",
+              "path": "/Users/demo/Projects/tide-loop/out/frames",
+              "reason": "还没有找到成品视频",
+              "reclaimable": 10813440,
+              "selected": false
+            }
+          ],
+          "reclaimable": 10813440
+        },
+        {
+          "bytes": 1302528,
+          "id": "intermediate",
+          "items": [
+            {
+              "bytes": 1302528,
+              "dev": 1,
+              "files": 1,
+              "ino": 1017,
+              "is_dir": false,
+              "meta": {
+                "holds": [
+                  "no_finished"
+                ],
+                "kind": "pass_log"
+              },
+              "mtime": 1796587200,
+              "name": "x264-0.log.mbtree",
+              "path": "/Users/demo/Projects/tide-loop/out/x264-0.log.mbtree",
+              "reason": "还没有找到成品视频",
+              "reclaimable": 1302528,
+              "selected": false
+            }
+          ],
+          "reclaimable": 1302528
+        },
+        {
+          "bytes": 8192,
+          "id": "old_versions",
+          "items": [
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "files": 1,
+              "ino": 1018,
+              "is_dir": false,
+              "meta": {
+                "height": 1080,
+                "seconds": 4.0,
+                "set": "out/tide-loop-v2.mp4",
+                "set_name": "tide-loop",
+                "suggest": "move",
+                "width": 1920
+              },
+              "mtime": 1796457600,
+              "name": "tide-loop-v2.mp4",
+              "path": "/Users/demo/Projects/tide-loop/out/tide-loop-v2.mp4",
+              "reason": "更早的版本",
+              "reclaimable": 4096,
+              "selected": false
+            },
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "files": 1,
+              "ino": 1019,
+              "is_dir": false,
+              "meta": {
+                "height": 1080,
+                "newest": true,
+                "seconds": 4.0,
+                "set": "out/tide-loop-v2.mp4",
+                "set_name": "tide-loop",
+                "suggest": "keep",
+                "width": 1920
+              },
+              "mtime": 1796630400,
+              "name": "tide-loop-v3.mp4",
+              "path": "/Users/demo/Projects/tide-loop/out/tide-loop-v3.mp4",
+              "reason": "建议保留：这是最新的一版",
+              "reclaimable": 4096,
+              "selected": false
+            },
+            {
+              "bytes": 4096,
+              "dev": 1,
+              "files": 1,
+              "ino": 1020,
+              "is_dir": false,
+              "meta": {
+                "height": 1080,
+                "seconds": 4.0,
+                "set": "out/tide-loop-v2.mp4",
+                "set_name": "tide-loop",
+                "suggest": "move",
+                "width": 1920
+              },
+              "mtime": 1796371200,
+              "name": "tide-loop.mp4",
+              "path": "/Users/demo/Projects/tide-loop/out/tide-loop.mp4",
+              "reason": "更早的版本",
+              "reclaimable": 4096,
+              "selected": false
+            }
+          ],
+          "reclaimable": 8192
+        },
+        {
+          "bytes": 12128256,
+          "id": "whole",
+          "items": [
+            {
+              "bytes": 12128256,
+              "dev": 1,
+              "files": 125,
+              "ino": 1021,
+              "is_dir": true,
+              "meta": {
+                "estimate": true,
+                "kind": "project"
+              },
+              "mtime": 1796630400,
+              "name": "tide-loop",
+              "path": "/Users/demo/Projects/tide-loop",
+              "reason": "整个文件夹，包括源码和素材，移走前请确认",
+              "reclaimable": 12128256,
+              "selected": false
+            }
+          ],
+          "reclaimable": 12128256
+        }
+      ],
+      "id": "/Users/demo/Projects/tide-loop",
+      "in_use": false,
+      "kind": "frames",
+      "last_active": 1796630400,
+      "name": "tide-loop",
+      "path": "/Users/demo/Projects/tide-loop"
+    }
+  ],
+  "roots": [
+    {
+      "path": "/Users/demo/Projects",
+      "state": "ok"
+    }
+  ],
+  "selected_bytes": 1921024,
+  "selected_reclaimable": 1921024
+}

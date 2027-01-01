@@ -1,0 +1,596 @@
+{
+  "files": {
+    "request": {
+      "home": "/Users/demo",
+      "items": [
+        {
+          "bytes": 4096,
+          "dev": 16777234,
+          "ino": 1000,
+          "path": "/Users/demo/Movies/Trip.mov"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1001,
+          "path": "/Users/demo/Movies/set"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1002,
+          "path": "/Users/demo/Movies/set/a.mov"
+        },
+        {
+          "bytes": 60000000000,
+          "dev": 16777234,
+          "files": 250000,
+          "ino": 1003,
+          "path": "/Users/demo/Projects/big"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1004,
+          "path": "/Users/demo/Library/Mobile Documents/com~apple~CloudDocs/计划.pdf"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1005,
+          "path": "/Users/demo/Library/Containers/com.example.Demo"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1006,
+          "path": "/Users/demo/Downloads"
+        },
+        {
+          "dev": 1,
+          "ino": 1,
+          "path": "/Users/demo/Documents/gone.pdf"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1007,
+          "path": "/Users/demo/Library/Caches"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1008,
+          "path": "/Users/demo/.ssh"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1009,
+          "path": "/Users/demo/Pictures/Photos Library.photoslibrary"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1010,
+          "path": "/Users/demo/Applications/Demo.app/Contents/MacOS"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1011,
+          "path": "/Users/demo/Library/Containers/com.example.Running"
+        }
+      ],
+      "purpose": "files",
+      "running_bundle_ids": [
+        "com.example.Running"
+      ],
+      "running_bundle_paths": [
+        "/Users/demo/Applications/Running.app"
+      ],
+      "self_bundle": "/Applications/Gleam.app"
+    },
+    "result": {
+      "covered": [
+        {
+          "by": "/Users/demo/Movies/set",
+          "path": "/Users/demo/Movies/set/a.mov"
+        }
+      ],
+      "ok": [
+        {
+          "dev": 16777234,
+          "ino": 1000,
+          "is_dir": false,
+          "path": "/Users/demo/Movies/Trip.mov",
+          "warn": []
+        },
+        {
+          "dev": 16777234,
+          "ino": 1001,
+          "is_dir": true,
+          "path": "/Users/demo/Movies/set",
+          "warn": []
+        },
+        {
+          "dev": 16777234,
+          "ino": 1003,
+          "is_dir": true,
+          "path": "/Users/demo/Projects/big",
+          "warn": [
+            "large_tree"
+          ]
+        },
+        {
+          "dev": 16777234,
+          "ino": 1004,
+          "is_dir": false,
+          "path": "/Users/demo/Library/Mobile Documents/com~apple~CloudDocs/计划.pdf",
+          "warn": [
+            "icloud"
+          ]
+        },
+        {
+          "dev": 16777234,
+          "ino": 1005,
+          "is_dir": true,
+          "path": "/Users/demo/Library/Containers/com.example.Demo",
+          "warn": [
+            "app_data"
+          ]
+        }
+      ],
+      "refused": [
+        {
+          "code": "standard_folder",
+          "path": "/Users/demo/Downloads",
+          "reason": "这是系统自带的文件夹，只能移动里面的东西"
+        },
+        {
+          "code": "missing",
+          "path": "/Users/demo/Documents/gone.pdf",
+          "reason": "已经不在了"
+        },
+        {
+          "code": "standard_folder",
+          "path": "/Users/demo/Library/Caches",
+          "reason": "这是系统自带的文件夹，只能移动里面的东西"
+        },
+        {
+          "code": "credentials",
+          "path": "/Users/demo/.ssh",
+          "reason": "里面是密钥和登录凭据"
+        },
+        {
+          "code": "managed_library",
+          "path": "/Users/demo/Pictures/Photos Library.photoslibrary",
+          "reason": "请在“照片”“音乐”等 App 里管理这个资料库"
+        },
+        {
+          "code": "in_package",
+          "path": "/Users/demo/Applications/Demo.app/Contents/MacOS",
+          "reason": "在应用或资料库包里面，请整体处理"
+        },
+        {
+          "by": "com.example.running",
+          "code": "running",
+          "path": "/Users/demo/Library/Containers/com.example.Running",
+          "reason": "应用正在运行，请先退出"
+        }
+      ]
+    }
+  },
+  "keep_groups_ok": {
+    "request": {
+      "home": "/Users/demo",
+      "items": [
+        {
+          "dev": 16777234,
+          "ino": 1012,
+          "path": "/Users/demo/Downloads/b.dmg"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1013,
+          "path": "/Users/demo/Downloads/c.dmg"
+        }
+      ],
+      "keep_groups": [
+        [
+          {
+            "dev": 16777234,
+            "ino": 1014,
+            "len": 10,
+            "mtime": 1797900000,
+            "path": "/Users/demo/Downloads/a.dmg"
+          },
+          {
+            "dev": 16777234,
+            "ino": 1012,
+            "len": 10,
+            "mtime": 1797900000,
+            "path": "/Users/demo/Downloads/b.dmg"
+          },
+          {
+            "dev": 16777234,
+            "ino": 1013,
+            "len": 10,
+            "mtime": 1797900000,
+            "path": "/Users/demo/Downloads/c.dmg"
+          }
+        ]
+      ],
+      "purpose": "files",
+      "running_bundle_ids": [
+        "com.example.Running"
+      ],
+      "running_bundle_paths": [
+        "/Users/demo/Applications/Running.app"
+      ],
+      "self_bundle": "/Applications/Gleam.app"
+    },
+    "result": {
+      "covered": [],
+      "ok": [
+        {
+          "dev": 16777234,
+          "ino": 1012,
+          "is_dir": false,
+          "path": "/Users/demo/Downloads/b.dmg",
+          "warn": []
+        },
+        {
+          "dev": 16777234,
+          "ino": 1013,
+          "is_dir": false,
+          "path": "/Users/demo/Downloads/c.dmg",
+          "warn": []
+        }
+      ],
+      "refused": []
+    }
+  },
+  "keep_one": {
+    "request": {
+      "home": "/Users/demo",
+      "items": [
+        {
+          "dev": 16777234,
+          "ino": 1014,
+          "path": "/Users/demo/Downloads/a.dmg"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1012,
+          "path": "/Users/demo/Downloads/b.dmg"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1013,
+          "path": "/Users/demo/Downloads/c.dmg"
+        }
+      ],
+      "keep_groups": [
+        [
+          {
+            "dev": 16777234,
+            "ino": 1014,
+            "len": 10,
+            "mtime": 1797900000,
+            "path": "/Users/demo/Downloads/a.dmg"
+          },
+          {
+            "dev": 16777234,
+            "ino": 1012,
+            "len": 10,
+            "mtime": 1797900000,
+            "path": "/Users/demo/Downloads/b.dmg"
+          },
+          {
+            "dev": 16777234,
+            "ino": 1013,
+            "len": 10,
+            "mtime": 1797900000,
+            "path": "/Users/demo/Downloads/c.dmg"
+          }
+        ]
+      ],
+      "purpose": "files",
+      "running_bundle_ids": [
+        "com.example.Running"
+      ],
+      "running_bundle_paths": [
+        "/Users/demo/Applications/Running.app"
+      ],
+      "self_bundle": "/Applications/Gleam.app"
+    },
+    "result": {
+      "covered": [],
+      "ok": [],
+      "refused": [
+        {
+          "code": "keep_one",
+          "path": "/Users/demo/Downloads/a.dmg",
+          "reason": "每组至少要留一份"
+        },
+        {
+          "code": "keep_one",
+          "path": "/Users/demo/Downloads/b.dmg",
+          "reason": "每组至少要留一份"
+        },
+        {
+          "code": "keep_one",
+          "path": "/Users/demo/Downloads/c.dmg",
+          "reason": "每组至少要留一份"
+        }
+      ]
+    }
+  },
+  "leftovers": {
+    "request": {
+      "home": "/Users/demo",
+      "items": [
+        {
+          "bundle_id": "com.example.Demo",
+          "dev": 16777234,
+          "ino": 1015,
+          "path": "/Users/demo/Library/Caches/com.example.Demo"
+        },
+        {
+          "bundle_id": "com.example.Demo",
+          "dev": 16777234,
+          "ino": 1016,
+          "path": "/Users/demo/Library/Preferences/com.example.Demo.plist"
+        },
+        {
+          "bundle_id": "com.example.Demo",
+          "dev": 16777234,
+          "ino": 1017,
+          "path": "/Users/demo/Library/LaunchAgents/com.example.Demo.helper.plist"
+        }
+      ],
+      "purpose": "leftovers",
+      "running_bundle_ids": [
+        "com.example.Running"
+      ],
+      "running_bundle_paths": [
+        "/Users/demo/Applications/Running.app"
+      ],
+      "self_bundle": "/Applications/Gleam.app"
+    },
+    "result": {
+      "covered": [],
+      "ok": [
+        {
+          "dev": 16777234,
+          "ino": 1015,
+          "is_dir": true,
+          "path": "/Users/demo/Library/Caches/com.example.Demo",
+          "warn": []
+        },
+        {
+          "dev": 16777234,
+          "ino": 1016,
+          "is_dir": false,
+          "path": "/Users/demo/Library/Preferences/com.example.Demo.plist",
+          "warn": []
+        },
+        {
+          "dev": 16777234,
+          "ino": 1017,
+          "is_dir": false,
+          "path": "/Users/demo/Library/LaunchAgents/com.example.Demo.helper.plist",
+          "warn": []
+        }
+      ],
+      "refused": []
+    }
+  },
+  "reasons": {
+    "apple_app": "macOS 自带的应用不能卸载",
+    "changed": "扫描之后有变化，请重新扫描",
+    "cloud_only": "内容只在云端，本机没有占用空间",
+    "credentials": "里面是密钥和登录凭据",
+    "denied": "没有权限读取或移动它",
+    "in_package": "在应用或资料库包里面，请整体处理",
+    "in_trash": "已经在废纸篓里了",
+    "in_use": "正在被 其他程序 使用，请先退出它",
+    "keep_one": "每组至少要留一份",
+    "locked": "已上锁，请先在访达里解锁",
+    "lossy_name": "文件名里有无法识别的字符，请在访达里处理",
+    "managed_library": "请在“照片”“音乐”等 App 里管理这个资料库",
+    "missing": "已经不在了",
+    "mount": "这是另一个磁盘",
+    "needs_admin": "需要管理员权限，Gleam 不申请",
+    "no_bundle_id": "认不出这是哪个应用，请在访达里处理",
+    "not_absolute": "路径不完整",
+    "not_owner": "不属于你的账户",
+    "outside_scope": "这个功能不处理这个位置",
+    "projects_folder": "这是放工程的总文件夹，只能移动里面的东西",
+    "protected": "系统或账户需要它，Gleam 不会动",
+    "repo_data": "这是代码仓库的历史记录，不能单独移走",
+    "running": "应用正在运行，请先退出",
+    "self": "这是 Gleam 自己",
+    "standard_folder": "这是系统自带的文件夹，只能移动里面的东西",
+    "symlink_in_path": "路径经过符号链接，Gleam 不跟随",
+    "system": "系统文件，不能移动",
+    "vendor_uninstaller": "它装了系统级组件，请用厂商提供的卸载工具"
+  },
+  "reset": {
+    "request": {
+      "home": "/Users/demo",
+      "items": [
+        {
+          "bundle_id": "com.example.Demo",
+          "dev": 16777234,
+          "ino": 1015,
+          "path": "/Users/demo/Library/Caches/com.example.Demo"
+        },
+        {
+          "bundle_id": "com.example.Demo",
+          "dev": 16777234,
+          "ino": 1017,
+          "path": "/Users/demo/Library/LaunchAgents/com.example.Demo.helper.plist"
+        }
+      ],
+      "purpose": "reset",
+      "running_bundle_ids": [
+        "com.example.Running"
+      ],
+      "running_bundle_paths": [
+        "/Users/demo/Applications/Running.app"
+      ],
+      "self_bundle": "/Applications/Gleam.app"
+    },
+    "result": {
+      "covered": [],
+      "ok": [
+        {
+          "dev": 16777234,
+          "ino": 1015,
+          "is_dir": true,
+          "path": "/Users/demo/Library/Caches/com.example.Demo",
+          "warn": []
+        }
+      ],
+      "refused": [
+        {
+          "code": "outside_scope",
+          "path": "/Users/demo/Library/LaunchAgents/com.example.Demo.helper.plist",
+          "reason": "这个功能不处理这个位置"
+        }
+      ]
+    }
+  },
+  "uninstall": {
+    "request": {
+      "app_roots": [
+        "/Users/demo/Applications"
+      ],
+      "home": "/Users/demo",
+      "items": [
+        {
+          "bundle_id": "com.example.Demo",
+          "dev": 16777234,
+          "ino": 1018,
+          "path": "/Users/demo/Applications/Demo.app"
+        },
+        {
+          "bundle_id": "com.example.Running",
+          "dev": 16777234,
+          "ino": 1019,
+          "path": "/Users/demo/Applications/Running.app"
+        }
+      ],
+      "purpose": "uninstall",
+      "running_bundle_ids": [
+        "com.example.Running"
+      ],
+      "running_bundle_paths": [
+        "/Users/demo/Applications/Running.app"
+      ],
+      "self_bundle": "/Applications/Gleam.app"
+    },
+    "result": {
+      "covered": [],
+      "ok": [
+        {
+          "dev": 16777234,
+          "ino": 1018,
+          "is_dir": true,
+          "path": "/Users/demo/Applications/Demo.app",
+          "warn": []
+        }
+      ],
+      "refused": [
+        {
+          "by": "Running",
+          "code": "running",
+          "path": "/Users/demo/Applications/Running.app",
+          "reason": "应用正在运行，请先退出"
+        }
+      ]
+    }
+  },
+  "video": {
+    "request": {
+      "home": "/Users/demo",
+      "items": [
+        {
+          "bytes": 1400000000,
+          "dev": 16777234,
+          "files": 960,
+          "ino": 1020,
+          "path": "/Users/demo/Projects/film/out/frames"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1021,
+          "path": "/Users/demo/Projects/film/成片/片子-小样.mp4"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1022,
+          "path": "/Users/demo/Projects/film/node_modules"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1023,
+          "path": "/Users/demo/Projects/film/.git"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1024,
+          "path": "/Users/demo/Projects"
+        },
+        {
+          "dev": 16777234,
+          "ino": 1015,
+          "path": "/Users/demo/Library/Caches/com.example.Demo"
+        }
+      ],
+      "purpose": "video",
+      "running_bundle_ids": [
+        "com.example.Running"
+      ],
+      "running_bundle_paths": [
+        "/Users/demo/Applications/Running.app"
+      ],
+      "self_bundle": "/Applications/Gleam.app"
+    },
+    "result": {
+      "covered": [],
+      "ok": [
+        {
+          "dev": 16777234,
+          "ino": 1020,
+          "is_dir": true,
+          "path": "/Users/demo/Projects/film/out/frames",
+          "warn": []
+        },
+        {
+          "dev": 16777234,
+          "ino": 1021,
+          "is_dir": false,
+          "path": "/Users/demo/Projects/film/成片/片子-小样.mp4",
+          "warn": []
+        },
+        {
+          "dev": 16777234,
+          "ino": 1022,
+          "is_dir": true,
+          "path": "/Users/demo/Projects/film/node_modules",
+          "warn": []
+        }
+      ],
+      "refused": [
+        {
+          "code": "repo_data",
+          "path": "/Users/demo/Projects/film/.git",
+          "reason": "这是代码仓库的历史记录，不能单独移走"
+        },
+        {
+          "code": "projects_folder",
+          "path": "/Users/demo/Projects",
+          "reason": "这是放工程的总文件夹，只能移动里面的东西"
+        },
+        {
+          "code": "outside_scope",
+          "path": "/Users/demo/Library/Caches/com.example.Demo",
+          "reason": "这个功能不处理这个位置"
+        }
+      ]
+    }
+  }
+}

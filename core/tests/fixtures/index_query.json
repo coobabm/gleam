@@ -1,0 +1,201 @@
+{
+  "find": {
+    "request": {
+      "handle": 1,
+      "limit": 50,
+      "q": "find",
+      "query": "mov"
+    },
+    "result": [
+      {
+        "bytes": 9437184,
+        "id": 6,
+        "kind": 0,
+        "name": "Movies",
+        "path": "/Users/demo/Movies"
+      },
+      {
+        "bytes": 6291456,
+        "id": 16,
+        "kind": 1,
+        "name": "Trip.mov",
+        "path": "/Users/demo/Movies/Trip.mov"
+      }
+    ]
+  },
+  "info": {
+    "request": {
+      "handle": 1,
+      "ids": [
+        6,
+        4,
+        7
+      ],
+      "q": "info"
+    },
+    "result": {
+      "generation": 1,
+      "items": [
+        {
+          "actionable": false,
+          "bytes": 9437184,
+          "children": 2,
+          "dev": 16777234,
+          "dom_type": 1,
+          "files": 2,
+          "flags": 0,
+          "id": 6,
+          "ino": 128591036,
+          "kind": 0,
+          "mtime": 1797947309,
+          "name": "Movies",
+          "parent": 0,
+          "path": "/Users/demo/Movies",
+          "type_class": 0
+        },
+        {
+          "actionable": false,
+          "bytes": 6291456,
+          "children": 2,
+          "dev": 16777234,
+          "dom_type": 5,
+          "files": 2,
+          "flags": 0,
+          "id": 4,
+          "ino": 128591040,
+          "kind": 0,
+          "mtime": 1797947309,
+          "name": "Downloads",
+          "parent": 0,
+          "path": "/Users/demo/Downloads",
+          "type_class": 0
+        },
+        {
+          "actionable": true,
+          "bytes": 5242880,
+          "children": 1,
+          "dev": 16777234,
+          "dom_type": 9,
+          "files": 1,
+          "flags": 0,
+          "id": 7,
+          "ino": 128591086,
+          "kind": 0,
+          "mtime": 1797947309,
+          "name": "VMs",
+          "parent": 0,
+          "path": "/Users/demo/VMs",
+          "type_class": 0
+        }
+      ]
+    }
+  },
+  "paths": {
+    "request": {
+      "handle": 1,
+      "ids": [
+        6,
+        4,
+        7
+      ],
+      "q": "paths"
+    },
+    "result": {
+      "paths": [
+        "/Users/demo/Movies",
+        "/Users/demo/Downloads",
+        "/Users/demo/VMs"
+      ]
+    }
+  },
+  "peek": {
+    "request": {
+      "handle": 1,
+      "ids": [
+        9
+      ],
+      "limit": 500,
+      "q": "peek"
+    },
+    "result": {
+      "generation": 1,
+      "items": [
+        {
+          "actionable": true,
+          "added": 1797947309,
+          "bytes": 163840,
+          "dev": 16777234,
+          "files": 40,
+          "flags": 0,
+          "id": null,
+          "ino": 128591045,
+          "kind": 0,
+          "len": 120000,
+          "mtime": 1797947309,
+          "name": "notes",
+          "path": "/Users/demo/Documents/notes",
+          "type_class": 0
+        }
+      ],
+      "limited": false,
+      "path": "/Users/demo/Documents",
+      "total": 1,
+      "total_bytes": 163840
+    }
+  },
+  "relocate": {
+    "request": {
+      "handle": 1,
+      "items": [
+        {
+          "from": "/Users/demo/Movies/Trip.mov",
+          "to": "/Users/demo/.Trash/Trip.mov"
+        }
+      ],
+      "q": "relocate"
+    },
+    "result": {
+      "generation": 2,
+      "root_bytes": 27430912,
+      "trash_bytes": 8388608,
+      "unsure": false
+    }
+  },
+  "stats": {
+    "request": {
+      "handle": 1,
+      "q": "stats"
+    },
+    "result": {
+      "bytes": 27430912,
+      "cancelled": false,
+      "denied": 0,
+      "dirs": 14,
+      "file_nodes": 8,
+      "files": 49,
+      "floor": 1048576,
+      "generation": 1,
+      "keep_file_min": 1048576,
+      "memory_bytes": 1829,
+      "nodes": 24,
+      "trash_bytes": 2097152,
+      "truncated": false
+    }
+  },
+  "trash_sweep": {
+    "request": {
+      "handle": 1,
+      "q": "trash_sweep"
+    },
+    "result": {
+      "generation": 3,
+      "gone": [
+        "/Users/demo/.Trash/Trip.mov"
+      ],
+      "readable": true,
+      "root_bytes": 21139456,
+      "trash_bytes": 2097152,
+      "unsure": false
+    }
+  }
+}

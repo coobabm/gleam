@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>zh_CN</string>
+	<key>CFBundleDisplayName</key>
+	<string>Gleam</string>
+	<key>CFBundleExecutable</key>
+	<string>Gleam</string>
+	<key>CFBundleIconFile</key>
+	<string>AppIcon</string>
+	<key>CFBundleIdentifier</key>
+	<string>dev.gleam.Gleam</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>Gleam</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<!-- 下面两个版本号打包时会被 build-app.sh 换掉：取自 core/Cargo.toml 和 git 提交数，不用在这里改 -->
+	<key>CFBundleShortVersionString</key>
+	<string>0.1.0</string>
+	<key>CFBundleVersion</key>
+	<string>1</string>
+	<key>LSApplicationCategoryType</key>
+	<string>public.app-category.utilities</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>15.0</string>
+	<key>NSFileProviderDomainUsageDescription</key>
+	<string>Gleam 读取这里的文件大小，画出空间分布；只有在你确认后，才会把选中的项移到废纸篓。不会上传任何内容。</string>
+	<key>NSAppDataUsageDescription</key>
+	<string>Gleam 查看其他应用留下的缓存和数据有多大；只有在你确认后，才会清理或移到废纸篓。不会上传任何内容。</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSHumanReadableCopyright</key>
+	<string>MIT License</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Gleam 读取这里的文件大小，画出空间分布；只有在你确认后，才会把选中的项移到废纸篓。不会上传任何内容。</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Gleam 读取这里的文件大小，画出空间分布；只有在你确认后，才会把选中的项移到废纸篓。不会上传任何内容。</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Gleam 读取这里的文件大小，画出空间分布；只有在你确认后，才会把选中的项移到废纸篓。不会上传任何内容。</string>
+	<key>NSRemovableVolumesUsageDescription</key>
+	<string>用来检查移动硬盘上的废纸篓；选了移动硬盘上的文件夹时，还会读取里面的文件大小。只有在你确认后才会移动或删除，不会上传任何内容。</string>
+	<key>NSNetworkVolumesUsageDescription</key>
+	<string>Gleam 读取这里的文件大小，画出空间分布；只有在你确认后，才会把选中的项移到废纸篓。不会上传任何内容。</string>
+</dict>
+</plist>

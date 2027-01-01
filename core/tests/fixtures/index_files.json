@@ -1,0 +1,157 @@
+{
+  "request": {
+    "handle": 1,
+    "limit": 2000,
+    "min_bytes": 1048576,
+    "q": "files"
+  },
+  "result": {
+    "by_kind": {
+      "archive": [
+        1,
+        2097152
+      ],
+      "audio": [
+        0,
+        0
+      ],
+      "installer": [
+        1,
+        4194304
+      ],
+      "other": [
+        1,
+        2097152
+      ],
+      "package": [
+        0,
+        0
+      ],
+      "raw": [
+        0,
+        0
+      ],
+      "video": [
+        2,
+        9437184
+      ],
+      "vm": [
+        1,
+        5242880
+      ]
+    },
+    "floor": 1048576,
+    "generation": 1,
+    "items": [
+      {
+        "actionable": true,
+        "activity": 1797900587,
+        "added": 1797900587,
+        "bytes": 6291456,
+        "dev": 16777234,
+        "flags": 0,
+        "id": 16,
+        "ino": 112441760,
+        "kind": "video",
+        "last_used": null,
+        "len": 6291456,
+        "mtime": 1797900587,
+        "name": "Trip.mov",
+        "path": "/Users/demo/Movies/Trip.mov",
+        "type_class": 1
+      },
+      {
+        "actionable": true,
+        "activity": 1797900587,
+        "added": 0,
+        "bytes": 5242880,
+        "dev": 16777234,
+        "flags": 1,
+        "id": 17,
+        "ino": 112441810,
+        "kind": "vm",
+        "last_used": null,
+        "len": 5242880,
+        "mtime": 1797900587,
+        "name": "Linux.utm",
+        "path": "/Users/demo/VMs/Linux.utm",
+        "type_class": 9
+      },
+      {
+        "actionable": true,
+        "activity": 1797900587,
+        "added": 1797900587,
+        "bytes": 4194304,
+        "dev": 16777234,
+        "flags": 0,
+        "id": 11,
+        "ino": 112441764,
+        "kind": "installer",
+        "last_used": null,
+        "len": 4194304,
+        "mtime": 1797900587,
+        "name": "Tool.dmg",
+        "path": "/Users/demo/Downloads/Tool.dmg",
+        "type_class": 5
+      },
+      {
+        "actionable": true,
+        "activity": 1797900587,
+        "added": 1797900587,
+        "bytes": 3145728,
+        "dev": 16777234,
+        "flags": 0,
+        "id": 20,
+        "ino": 112441762,
+        "kind": "video",
+        "last_used": null,
+        "len": 3145728,
+        "mtime": 1797900587,
+        "name": "short.mp4",
+        "path": "/Users/demo/Movies/Clips/short.mp4",
+        "type_class": 1
+      },
+      {
+        "actionable": true,
+        "activity": 1797900587,
+        "added": 1797900587,
+        "bytes": 2097152,
+        "dev": 16777234,
+        "flags": 0,
+        "id": 10,
+        "ino": 112441767,
+        "kind": "other",
+        "last_used": null,
+        "len": 2097152,
+        "mtime": 1797900587,
+        "name": "report.pdf",
+        "path": "/Users/demo/Documents/report.pdf",
+        "type_class": 4
+      },
+      {
+        "actionable": true,
+        "activity": 1797900587,
+        "added": 1797900587,
+        "bytes": 2097152,
+        "dev": 16777234,
+        "flags": 0,
+        "id": 12,
+        "ino": 112441765,
+        "kind": "archive",
+        "last_used": null,
+        "len": 2097152,
+        "mtime": 1797900587,
+        "name": "photos.zip",
+        "path": "/Users/demo/Downloads/photos.zip",
+        "type_class": 5
+      }
+    ],
+    "limited": false,
+    "matched": 6,
+    "matched_bytes": 23068672,
+    "truncated": false,
+    "unreadable": [],
+    "unreadable_ids": [],
+    "unreadable_count": 0
+  }
+}

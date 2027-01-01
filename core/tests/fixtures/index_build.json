@@ -1,0 +1,192 @@
+{
+  "events": [
+    {
+      "bytes": 27430912,
+      "denied": 0,
+      "dirs": 14,
+      "elapsed_ms": 6,
+      "entries": 63,
+      "files": 49,
+      "nodes": 24,
+      "path": "/Users/demo/Library/Caches/com.example",
+      "stage": "finalize",
+      "top": [
+        {
+          "bytes": 9437184,
+          "done": true,
+          "files": 2,
+          "kids": [
+            {
+              "bytes": 3145728,
+              "done": true,
+              "files": 1,
+              "name": "Clips"
+            }
+          ],
+          "kind": "dir",
+          "name": "Movies"
+        },
+        {
+          "bytes": 6291456,
+          "done": true,
+          "files": 2,
+          "kind": "dir",
+          "name": "Downloads"
+        },
+        {
+          "bytes": 5242880,
+          "done": true,
+          "files": 1,
+          "kids": [
+            {
+              "bytes": 5242880,
+              "done": true,
+              "files": 1,
+              "name": "Linux.utm"
+            }
+          ],
+          "kind": "dir",
+          "name": "VMs"
+        },
+        {
+          "bytes": 2260992,
+          "done": true,
+          "files": 41,
+          "kids": [
+            {
+              "bytes": 163840,
+              "done": true,
+              "files": 40,
+              "name": "notes"
+            }
+          ],
+          "kind": "dir",
+          "name": "Documents"
+        },
+        {
+          "bytes": 2097152,
+          "done": true,
+          "files": 1,
+          "kind": "dir",
+          "name": ".Trash"
+        },
+        {
+          "bytes": 2097152,
+          "done": true,
+          "files": 1,
+          "kids": [
+            {
+              "bytes": 2097152,
+              "done": true,
+              "files": 1,
+              "name": "Caches"
+            }
+          ],
+          "kind": "dir",
+          "name": "Library"
+        },
+        {
+          "bytes": 4096,
+          "done": true,
+          "files": 1,
+          "kind": "small",
+          "name": ""
+        }
+      ],
+      "type": "index_progress",
+      "volume_free": 36000000000,
+      "volume_total": 1000000000000,
+      "volume_used": 964000000000
+    },
+    {
+      "bytes": 2097152,
+      "files": 1,
+      "kind": "dir",
+      "name": ".Trash",
+      "type": "index_top_done"
+    },
+    {
+      "bytes": 9437184,
+      "files": 2,
+      "kind": "dir",
+      "name": "Movies",
+      "type": "index_top_done"
+    },
+    {
+      "bytes": 6291456,
+      "files": 2,
+      "kind": "dir",
+      "name": "Downloads",
+      "type": "index_top_done"
+    },
+    {
+      "bytes": 5242880,
+      "files": 1,
+      "kind": "dir",
+      "name": "VMs",
+      "type": "index_top_done"
+    },
+    {
+      "bytes": 2097152,
+      "files": 1,
+      "kind": "dir",
+      "name": "Library",
+      "type": "index_top_done"
+    },
+    {
+      "bytes": 2260992,
+      "files": 41,
+      "kind": "dir",
+      "name": "Documents",
+      "type": "index_top_done"
+    }
+  ],
+  "request": {
+    "home": "/Users/demo",
+    "job": 1099511627776,
+    "keep_file_min": 1048576,
+    "locked_roots": [
+      "/Users/demo/Library/Containers/com.other.App"
+    ],
+    "max_nodes": 3000000,
+    "mode": "home",
+    "root": "/Users/demo",
+    "skip_cloud": false
+  },
+  "result": {
+    "bytes": 27430912,
+    "cancelled": false,
+    "dataless": 0,
+    "dataless_logical": 0,
+    "denied": 0,
+    "dirs": 14,
+    "elapsed_ms": 12,
+    "entries": 63,
+    "errors": 0,
+    "files": 49,
+    "finalize_ms": 12,
+    "floor": 1048576,
+    "generation": 1,
+    "handle": 1,
+    "locked": [
+      {
+        "path": "/Users/demo/Library/Containers/com.other.App",
+        "reason": "tcc"
+      }
+    ],
+    "memory_bytes": 1916,
+    "mode": "home",
+    "mounts": 0,
+    "nodes": 24,
+    "partial": false,
+    "purgeable_bytes": 0,
+    "released": [],
+    "root": "/Users/demo",
+    "symlinks": 0,
+    "threads": 8,
+    "truncated": false,
+    "volume_free": 36000000000,
+    "volume_total": 1000000000000,
+    "walk_ms": 12
+  }
+}

@@ -1,0 +1,6 @@
+module CGleamCore [system] {
+    header "../../../core/include/gleam_core.h"
+    header "../../../core/include/gleam_tools.h"
+    header "../../../core/include/gleam_video.h"
+    export *
+}

@@ -1,0 +1,621 @@
+{
+  "events": [
+    {
+      "done_bytes": 0,
+      "done_files": 0,
+      "groups": 0,
+      "reclaimable": 0,
+      "stage": "size",
+      "total_bytes": 48234496,
+      "total_files": 11,
+      "type": "dupe_progress"
+    },
+    {
+      "done_bytes": 48234496,
+      "done_files": 11,
+      "groups": 0,
+      "reclaimable": 0,
+      "stage": "size",
+      "total_bytes": 48234496,
+      "total_files": 11,
+      "type": "dupe_progress"
+    },
+    {
+      "done_bytes": 0,
+      "done_files": 0,
+      "groups": 0,
+      "reclaimable": 0,
+      "stage": "head",
+      "total_bytes": 57344,
+      "total_files": 7,
+      "type": "dupe_progress"
+    },
+    {
+      "groups": [
+        {
+          "count": 3,
+          "files": [
+            {
+              "id": 13,
+              "path": "/Users/demo/Downloads/讲座录像.mp4"
+            },
+            {
+              "id": 8,
+              "path": "/Users/demo/Desktop/讲座录像 (1).mp4"
+            },
+            {
+              "id": 14,
+              "path": "/Users/demo/Movies/讲座录像.mp4"
+            }
+          ],
+          "len": 6291456,
+          "likely": "192db3f09e5c8fe2",
+          "package": false,
+          "reclaimable_max": 12582912
+        },
+        {
+          "count": 2,
+          "files": [
+            {
+              "id": 9,
+              "path": "/Users/demo/Documents/素材.zip"
+            },
+            {
+              "id": 12,
+              "path": "/Users/demo/Downloads/素材.zip"
+            }
+          ],
+          "len": 4194304,
+          "likely": "4604f4f1195f96d0",
+          "package": false,
+          "reclaimable_max": 4194304
+        },
+        {
+          "count": 2,
+          "files": [
+            {
+              "id": 19,
+              "path": "/Users/demo/Projects/disk-a.img"
+            },
+            {
+              "id": 20,
+              "path": "/Users/demo/Projects/disk-b.img"
+            }
+          ],
+          "len": 2097152,
+          "likely": "5bffe4c829862a3f",
+          "package": false,
+          "reclaimable_max": 2097152
+        },
+        {
+          "count": 2,
+          "files": [
+            {
+              "id": 10,
+              "path": "/Users/demo/Downloads/片头曲.band"
+            },
+            {
+              "id": 16,
+              "path": "/Users/demo/Music/片头曲.band"
+            }
+          ],
+          "len": 1452957,
+          "likely": "e7d9f711662df458",
+          "package": true,
+          "reclaimable_max": 1462272
+        }
+      ],
+      "reclaimable_max": 20336640,
+      "total_files": 9,
+      "total_groups": 4,
+      "type": "dupe_likely"
+    },
+    {
+      "done_bytes": 0,
+      "done_files": 0,
+      "groups": 0,
+      "reclaimable": 0,
+      "stage": "full",
+      "total_bytes": 34363194,
+      "total_files": 15,
+      "type": "dupe_progress"
+    },
+    {
+      "group": {
+        "clone_only": false,
+        "family_bytes": [
+          6291456,
+          0,
+          0
+        ],
+        "files": [
+          {
+            "bytes": 6291456,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 14,
+            "ino": 4200001,
+            "keep": true,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Movies/讲座录像.mp4",
+            "private_bytes": 0
+          },
+          {
+            "bytes": 6291456,
+            "clone": true,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 15,
+            "ino": 4200002,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Movies/讲座录像副本.mp4",
+            "private_bytes": 0
+          },
+          {
+            "bytes": 6291456,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 1,
+            "id": 13,
+            "ino": 4200003,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Downloads/讲座录像.mp4",
+            "private_bytes": 6291456
+          },
+          {
+            "bytes": 6291456,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 2,
+            "id": 8,
+            "ino": 4200004,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Desktop/讲座录像 (1).mp4",
+            "private_bytes": 6291456
+          }
+        ],
+        "hash": "4a94213bc0075afe",
+        "len": 6291456,
+        "likely": "192db3f09e5c8fe2",
+        "package": false,
+        "reclaimable": 12582912
+      },
+      "type": "dupe_group"
+    },
+    {
+      "group": {
+        "clone_only": false,
+        "family_bytes": [
+          0,
+          4194304
+        ],
+        "files": [
+          {
+            "bytes": 4194304,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 9,
+            "ino": 4200005,
+            "keep": true,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Documents/素材.zip",
+            "private_bytes": 4194304
+          },
+          {
+            "bytes": 4194304,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 1,
+            "id": 12,
+            "ino": 4200006,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Downloads/素材.zip",
+            "private_bytes": 0
+          },
+          {
+            "bytes": 4194304,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 1,
+            "id": 11,
+            "ino": 4200007,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Downloads/素材 2.zip",
+            "private_bytes": 0
+          }
+        ],
+        "hash": "d62dddb018d27581",
+        "len": 4194304,
+        "likely": "4604f4f1195f96d0",
+        "package": false,
+        "reclaimable": 4194304
+      },
+      "type": "dupe_group"
+    },
+    {
+      "likely": "5bffe4c829862a3f",
+      "type": "dupe_dissolved"
+    },
+    {
+      "group": {
+        "clone_only": false,
+        "family_bytes": [
+          0,
+          0
+        ],
+        "files": [
+          {
+            "bytes": 1462272,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 16,
+            "ino": 4200008,
+            "keep": true,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Music/片头曲.band",
+            "private_bytes": 1462272
+          },
+          {
+            "bytes": 1462272,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 1,
+            "id": 10,
+            "ino": 4200009,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Downloads/片头曲.band",
+            "private_bytes": 1462272
+          }
+        ],
+        "hash": "c5d66e3e358f3da6",
+        "len": 1452957,
+        "likely": "e7d9f711662df458",
+        "package": true,
+        "reclaimable": 1462272
+      },
+      "type": "dupe_group"
+    },
+    {
+      "done_bytes": 34363194,
+      "done_files": 15,
+      "groups": 3,
+      "path": "/Users/demo/Music/片头曲.band",
+      "reclaimable": 18239488,
+      "stage": "full",
+      "total_bytes": 34363194,
+      "total_files": 15,
+      "type": "dupe_progress"
+    },
+    {
+      "group": {
+        "clone_only": true,
+        "family_bytes": [
+          3145728
+        ],
+        "files": [
+          {
+            "bytes": 3145728,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 18,
+            "ino": 4200010,
+            "keep": true,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Pictures/全家福.tif",
+            "private_bytes": 0
+          },
+          {
+            "bytes": 3145728,
+            "clone": true,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 17,
+            "ino": 4200011,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Pictures/全家福 copy.tif",
+            "private_bytes": 0
+          }
+        ],
+        "hash": "bbd5490e0a27c416",
+        "len": 3145728,
+        "package": false,
+        "reclaimable": 0
+      },
+      "type": "dupe_group"
+    }
+  ],
+  "request": {
+    "exclude_dir_names": [
+      "node_modules",
+      ".git",
+      ".venv",
+      "venv",
+      "DerivedData",
+      "Pods",
+      ".build",
+      "target"
+    ],
+    "handle": 1,
+    "include_library": false,
+    "include_packages": true,
+    "job": 1099511627776,
+    "min_bytes": 1048576
+  },
+  "result": {
+    "cancelled": false,
+    "candidate_bytes": 48234496,
+    "candidates": 11,
+    "changed_during_scan": 0,
+    "clone_aliases": 3,
+    "collect_ms": 12,
+    "edge_bytes": 57344,
+    "elapsed_ms": 12,
+    "floor": 1048576,
+    "full_ms": 12,
+    "generation": 1,
+    "groups": [
+      {
+        "clone_only": false,
+        "family_bytes": [
+          6291456,
+          0,
+          0
+        ],
+        "files": [
+          {
+            "bytes": 6291456,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 14,
+            "ino": 4200001,
+            "keep": true,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Movies/讲座录像.mp4",
+            "private_bytes": 0
+          },
+          {
+            "bytes": 6291456,
+            "clone": true,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 15,
+            "ino": 4200002,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Movies/讲座录像副本.mp4",
+            "private_bytes": 0
+          },
+          {
+            "bytes": 6291456,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 1,
+            "id": 13,
+            "ino": 4200003,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Downloads/讲座录像.mp4",
+            "private_bytes": 6291456
+          },
+          {
+            "bytes": 6291456,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 2,
+            "id": 8,
+            "ino": 4200004,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Desktop/讲座录像 (1).mp4",
+            "private_bytes": 6291456
+          }
+        ],
+        "hash": "4a94213bc0075afe",
+        "len": 6291456,
+        "likely": "192db3f09e5c8fe2",
+        "package": false,
+        "reclaimable": 12582912
+      },
+      {
+        "clone_only": false,
+        "family_bytes": [
+          0,
+          4194304
+        ],
+        "files": [
+          {
+            "bytes": 4194304,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 9,
+            "ino": 4200005,
+            "keep": true,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Documents/素材.zip",
+            "private_bytes": 4194304
+          },
+          {
+            "bytes": 4194304,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 1,
+            "id": 12,
+            "ino": 4200006,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Downloads/素材.zip",
+            "private_bytes": 0
+          },
+          {
+            "bytes": 4194304,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 1,
+            "id": 11,
+            "ino": 4200007,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Downloads/素材 2.zip",
+            "private_bytes": 0
+          }
+        ],
+        "hash": "d62dddb018d27581",
+        "len": 4194304,
+        "likely": "4604f4f1195f96d0",
+        "package": false,
+        "reclaimable": 4194304
+      },
+      {
+        "clone_only": false,
+        "family_bytes": [
+          0,
+          0
+        ],
+        "files": [
+          {
+            "bytes": 1462272,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 16,
+            "ino": 4200008,
+            "keep": true,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Music/片头曲.band",
+            "private_bytes": 1462272
+          },
+          {
+            "bytes": 1462272,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 1,
+            "id": 10,
+            "ino": 4200009,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Downloads/片头曲.band",
+            "private_bytes": 1462272
+          }
+        ],
+        "hash": "c5d66e3e358f3da6",
+        "len": 1452957,
+        "likely": "e7d9f711662df458",
+        "package": true,
+        "reclaimable": 1462272
+      },
+      {
+        "clone_only": true,
+        "family_bytes": [
+          3145728
+        ],
+        "files": [
+          {
+            "bytes": 3145728,
+            "clone": false,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 18,
+            "ino": 4200010,
+            "keep": true,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Pictures/全家福.tif",
+            "private_bytes": 0
+          },
+          {
+            "bytes": 3145728,
+            "clone": true,
+            "clone_unknown": false,
+            "dev": 16777234,
+            "family": 0,
+            "id": 17,
+            "ino": 4200011,
+            "keep": false,
+            "links": 1,
+            "mtime": 1790000000,
+            "path": "/Users/demo/Pictures/全家福 copy.tif",
+            "private_bytes": 0
+          }
+        ],
+        "hash": "bbd5490e0a27c416",
+        "len": 3145728,
+        "package": false,
+        "reclaimable": 0
+      }
+    ],
+    "hard_link_aliases": 0,
+    "hashed_bytes": 34363194,
+    "hashed_files": 15,
+    "head_ms": 12,
+    "likely_files": 9,
+    "likely_groups": 4,
+    "limited": false,
+    "missing": 0,
+    "packages": 2,
+    "reclaimable": 18239488,
+    "same_size": 11,
+    "skipped_cloud": 0,
+    "skipped_dataless": 0,
+    "skipped_hollow": 0,
+    "skipped_lossy": 0,
+    "skipped_package": 2,
+    "threads": 1,
+    "total_groups": 4,
+    "truncated": false,
+    "unreadable": 0
+  }
+}
